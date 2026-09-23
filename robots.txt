@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ovhhx.cn/sitemap.xml

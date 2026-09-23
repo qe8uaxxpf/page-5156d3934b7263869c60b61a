@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f92abbbd8e4c02f4b87c027c",
+  "owner": "qe8uaxxpf",
+  "repo": "page-5156d3934b7263869c60b61a",
+  "title": "球加速",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "5156d3934b7263869c60b61a",
+      "a": "球加速",
+      "b": "机场官网线路发布页",
+      "entity": "球加速",
+      "brand": "球加速",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "deb99258c940663a4ed2f967ccb84ac993e45ecf6da1bb7c6c9333f15dc3fef1",
+      "content": {
+        "primary_entity": "球加速",
+        "keyword1": "球加速",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_HERO_SUBTITLE": "球加速，连接全球的加速器",
+          "AI_HERO_INTRO": "球加速为需要稳定海外网络连接的用户提供多套餐选择，覆盖基础流媒体解锁到IPLC专线游戏加速，按设备数量与月流量灵活匹配，支持多平台客户端订阅导入，让跨境访问更顺畅。",
+          "AI_VISUAL_TITLE": "球加速·机场加速器",
+          "AI_HIGHLIGHT_1": "多档套餐按需选择",
+          "AI_HIGHLIGHT_2": "支持多设备同时在线",
+          "AI_HIGHLIGHT_3": "覆盖流媒体与游戏加速",
+          "AI_DESCRIPTION": "，球加速提供基础版、旗舰版与团队版三档套餐，分别满足每月100GB、300GB与1000GB流量需求，支持3台、5台与20台设备同时在线，旗舰版配备IPLC专线游戏加速与全节点原生流媒体解锁，团队版增加VIP专属高带宽节点与企业定制路由，年付方案更经济。",
+          "AI_FEATURES_TITLE": "球加速核心特点",
+          "AI_FEATURES_INTRO": "从流量、设备到线路品质，球加速用清晰套餐配置帮你找到适合的加速方案。",
+          "AI_FEATURE_TITLE_1": "按需选套餐",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB流量，旗舰版300GB，团队版1000GB，按个人或团队用量灵活升级。",
+          "AI_FEATURE_TITLE_2": "设备数量匹配",
+          "AI_FEATURE_TEXT_2": "基础版支持3台设备，旗舰版5台，团队版20台，多设备家庭或小型团队均可覆盖。",
+          "AI_FEATURE_TITLE_3": "线路品质分级",
+          "AI_FEATURE_TEXT_3": "旗舰版搭载IPLC专线游戏加速，团队版提供VIP专属高带宽节点，延迟与稳定性更优。",
+          "AI_CLIENTS_TITLE": "选择你的设备客户端",
+          "AI_CLIENTS_INTRO": "球加速订阅支持在常用客户端导入使用，不同系统请根据客户端文档配置，设备兼容以实际测试为准。",
+          "AI_PLANS_TITLE": "球加速套餐对比",
+          "AI_PLANS_INTRO": "三档套餐流量、设备数与线路品质逐级提升，年付更划算，可根据日常使用强度选择。",
+          "AI_GUIDE_TITLE": "球加速使用三步",
+          "AI_GUIDE_INTRO": "从选择套餐到配置订阅，简单三步即可开始使用球加速。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版或团队版中选定适合的套餐。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用设备系统与客户端是否满足订阅导入条件，参考对应客户端文档。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "获取订阅链接后，按客户端指引导入配置，即可在设备上启用球加速网络。",
+          "AI_FAQ_TITLE": "球加速常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "球加速套餐可以中途升级吗？",
+          "AI_FAQ_ANSWER_1": "支持在会员中心按剩余周期补差价升级，升级后流量与设备数即刻按新套餐生效。",
+          "AI_FAQ_QUESTION_2": "同时在线设备数量如何计算？",
+          "AI_FAQ_ANSWER_2": "以同时连接球加速网络的设备数为准，超出套餐数量时新设备无法连接，可升级或断开其他设备。",
+          "AI_FAQ_QUESTION_3": "年付方案比月付便宜多少？",
+          "AI_FAQ_ANSWER_3": "基础版年付150元，旗舰版年付350元，团队版年付850元，相当于按月付费的约八三折。",
+          "AI_FAQ_QUESTION_4": "IPLC专线适合哪些场景？",
+          "AI_FAQ_ANSWER_4": "旗舰版IPLC专线针对游戏加速优化，适合对延迟敏感的游戏、语音会议及实时协作场景。",
+          "AI_FAQ_QUESTION_5": "订阅链接可以分享给他人吗？",
+          "AI_FAQ_ANSWER_5": "订阅链接与账号绑定，分享可能导致账号被限制，建议每个账号在套餐允许的设备范围内使用。",
+          "AI_CLOSING_TITLE": "球加速，选对套餐更顺畅",
+          "AI_CLOSING_TEXT": "根据设备数与流量需求选定套餐，按客户端文档导入订阅，即刻体验球加速。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ovhhx.cn",
+    "host": "ovhhx.cn"
+  },
+  "file_hashes": {
+    "index.html": "837a0f64a62cb687b84c564eff50ff93f71f6cb54885820a0568d16914f4bf79",
+    "sitemap.xml": "4f5c21b8f787bfe27820712262762f6d7f679673a400fce025743acd5d7f6d5c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "52e9b449b1c2b98cfbf56fc04a648bb509a6c0dc3e71bfba04efb22cee18f971",
+    "robots.txt": "199f24d801688d3ea966220d1547e72fab0f4e697de2c3004fa9c13e130f562d",
+    "3da5ae66987fb2aee0f85e839ea123b1.txt": "cdbd954914ce007cb20fd45e9e69babdfe519e53480604bd4f02da2b1fad8dd4"
+  },
+  "revision": "7836b4868e1595207e5e52e8a4b5d0570dc5feec47f94e1d0c7c0a46e0752459"
+}
